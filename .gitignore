@@ -1,0 +1,42 @@
+**/node_modules/
+
+# Build outputs
+/build
+/dist
+/.parcel-cache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Environment variables
+.env
+.env.*.local
+
+# Test coverage
+/coverage
+
+# Cache
+.cache/
+*.tmp
+*.temp
+
+# Dependencies lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Misc
+*.tgz
+*.bak

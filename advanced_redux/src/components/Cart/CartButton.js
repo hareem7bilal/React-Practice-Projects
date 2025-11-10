@@ -1,0 +1,22 @@
+import classes from './CartButton.module.css';
+import { toggle } from '../../store/ui-slice';
+import { useDispatch, useSelector } from 'react-redux';
+
+const CartButton = (props) => {
+  const dispatch = useDispatch()
+
+  const cartQuantity = useSelector(state=>state.cart.totalQuantity)
+
+  const toggleCartHandler = () => {
+    dispatch(toggle()) // we need to execute the action creator method to return action object
+  }
+
+  return (
+    <button className={classes.button} onClick={toggleCartHandler}>
+      <span>My Cart</span>
+      <span className={classes.badge}>{cartQuantity}</span>
+    </button>
+  );
+};
+
+export default CartButton;
